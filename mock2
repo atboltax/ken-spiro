@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rabbi Ken Spiro</title>
+  <style>
+    body { font-family: 'Open Sans', sans-serif; margin: 0; color: #1C3D5A; background: #fff; }
+    header { background: #1C3D5A; color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    header nav a { color: white; margin: 0 1rem; text-decoration: none; font-weight: 600; }
+    .hero { background: url('https://via.placeholder.com/1400x400?text=Jerusalem+Hero+Image') center/cover no-repeat; color: white; text-align: center; padding: 6rem 2rem; }
+    .hero h1 { font-family: 'Merriweather', serif; font-size: 2.5rem; }
+    .hero p { font-size: 1.25rem; margin: 1rem 0; }
+    .hero button { background: #D4A017; border: none; padding: 0.75rem 1.5rem; font-size: 1rem; border-radius: 8px; cursor: pointer; }
+    section { padding: 3rem 2rem; max-width: 1100px; margin: auto; }
+    h2 { font-family: 'Merriweather', serif; margin-bottom: 1rem; }
+    .highlight { display: flex; align-items: center; gap: 2rem; background: #F5F5F5; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+    .highlight img { width: 250px; border-radius: 12px; }
+    .highlight-content { flex: 1; }
+    .highlight-buttons { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; align-items: center; }
+    .highlight-buttons a img { height: 40px; }
+    .player { margin-top: 1.5rem; }
+    iframe { border-radius: 12px; width: 100%; height: 180px; border: none; }
+    .see-all { margin-top: 1rem; display: inline-block; background: #D4A017; color: #1C3D5A; padding: 0.6rem 1.2rem; border-radius: 6px; text-decoration: none; font-weight: 600; }
+    .see-all:hover { background: #1C3D5A; color: white; }
+    .resources, .events { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+    .card { background: #F5F5F5; padding: 1.5rem; border-radius: 12px; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .card img { max-width: 100px; margin-bottom: 1rem; }
+    .about { display: flex; align-items: center; gap: 2rem; }
+    .about img { width: 200px; border-radius: 50%; }
+    .donate { text-align: center; background: #1C3D5A; color: white; padding: 3rem 2rem; border-radius: 12px; }
+    .donate button { background: #D4A017; border: none; padding: 1rem 2rem; border-radius: 8px; font-size: 1.2rem; cursor: pointer; }
+    footer { background: #1C3D5A; color: white; text-align: center; padding: 2rem; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Rabbi Ken Spiro</div>
+    <nav>
+      <a href="#podcast">Podcast</a>
+      <a href="#resources">Resources</a>
+      <a href="#events">Events</a>
+      <a href="#about">About</a>
+      <a href="#donate">Donate</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to Rabbi Ken Spiro</h1>
+    <p>Exploring Jewish History, Destiny & Values</p>
+    <a href="https://podcasts.apple.com/ca/podcast/remember-whats-next/id1542256323" target="_blank">
+      <button>Listen Now</button>
+    </a>
+  </section>
+
+  <section id="podcast">
+    <h2>🎧 Featured: The Podcast</h2>
+    <div class="highlight">
+      <img src="https://via.placeholder.com/250x250?text=Podcast+Cover" alt="Podcast Cover">
+      <div class="highlight-content">
+        <h3>Remember What’s Next</h3>
+        <p>Rabbi Ken Spiro’s podcast explores Jewish history, heritage, and destiny in engaging episodes that bring the past to life.</p>
+        <div class="highlight-buttons">
+          <a href="https://podcasts.apple.com/ca/podcast/remember-whats-next/id1542256323" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Apple_Podcasts_logo.svg" alt="Apple Podcasts">
+          </a>
+          <a href="https://open.spotify.com/show/5Z21fxCz6IwlEzA4bFtEDP" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg" alt="Spotify">
+          </a>
+          <a href="https://podcasts.google.com/feed/aHR0cHM6Ly9mZWVkcy5jYXB0aXZhdGUuZm0vcmVtZW1iZXItd2hhdHMtbmV4dA" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Podcasts_Logo.png" alt="Google Podcasts">
+          </a>
+        </div>
+        <div class="player">
+          <iframe allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation-by-user-activation" src="https://embed.podcasts.apple.com/ca/podcast/remember-whats-next/id1542256323"></iframe>
+        </div>
+        <a href="https://podcasts.apple.com/ca/podcast/remember-whats-next/id1542256323" target="_blank" class="see-all">See All Episodes →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources">
+    <h2>Free Resources</h2>
+    <div class="resources">
+      <div class="card">
+        <img src="https://via.placeholder.com/100?text=🎧" alt="Audio">
+        <h3>Audio</h3>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/100?text=🎥" alt="Video">
+        <h3>Video</h3>
+      </div>
+      <div class="card">
+        <img src="https://via.placeholder.com/100?text=📖" alt="Articles">
+        <h3>Articles</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="events">
+    <h2>Upcoming Events</h2>
+    <div class="events">
+      <div class="card">
+        <h3>Lecture in NYC</h3>
+        <p>Sept 15, 2025</p>
+      </div>
+      <div class="card">
+        <h3>Online Webinar</h3>
+        <p>Oct 10, 2025</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <img src="https://via.placeholder.com/200x200?text=Rabbi+Ken+Spiro" alt="Rabbi Ken Spiro">
+    <div>
+      <h2>About Rabbi Ken Spiro</h2>
+      <p>Rabbi Ken Spiro is a historian, author, and lecturer specializing in Jewish history and values. His teachings connect the past with contemporary life, inspiring audiences worldwide.</p>
+    </div>
+  </section>
+
+  <section id="donate" class="donate">
+    <h2>Support the Work</h2>
+    <p>Your contributions help bring Jewish history and values to more people worldwide.</p>
+    <button>Donate Now</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Rabbi Ken Spiro | All rights reserved</p>
+  </footer>
+</body>
+</html>
